@@ -110,7 +110,7 @@ payload:
   - DOMAIN-SUFFIX,yxv6.emby-cm.ccwu.cc
   - DOMAIN-SUFFIX,yx.emby-cu.ccwu.cc
   # 百花剧院
-  - DOMAIN-SUFFIX,emby.ibukifuko.tech
+  - DOMAIN-SUFFIX,ibukifuko.tech
   # 大厨
   - DOMAIN-SUFFIX,e.zhuhule.com
   # 叶子
