@@ -140,6 +140,7 @@ payload:
   - DOMAIN-SUFFIX,embycc.wybcs.work
   #9527
   - DOMAIN-SUFFIX,emby.9ll.kdns.fr
+  - DOMAIN-SUFFIX,fmao.eu.org
   # cc
   - DOMAIN-SUFFIX,ccemby.eu.org
   
