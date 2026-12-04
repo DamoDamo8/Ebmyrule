@@ -143,7 +143,9 @@ payload:
   - DOMAIN-SUFFIX,fmao.eu.org
   # cc
   - DOMAIN-SUFFIX,ccemby.eu.org
-  
+  # 观澜
+  - DOMAIN-SUFFIX,emby.guanlan.org
+  - DOMAIN-SUFFIX,og.998899.dpdns.org
   
   - IP-CIDR,193.123.73.89/32,no-resolve
   - IP-CIDR,162.159.20.184/32,no-resolve
