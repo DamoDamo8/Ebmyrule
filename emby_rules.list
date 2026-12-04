@@ -111,6 +111,8 @@ DOMAIN-SUFFIX,embycc.wybcs.work
 DOMAIN-SUFFIX,emby.9ll.kdns.fr
 DOMAIN-SUFFIX,fmao.eu.org
 DOMAIN-SUFFIX,ccemby.eu.org
+DOMAIN-SUFFIX,emby.guanlan.org
+DOMAIN-SUFFIX,og.998899.dpdns.org
 IP-CIDR,193.123.73.89/32,no-resolve
 IP-CIDR,162.159.20.184/32,no-resolve
 IP-CIDR,38.147.107.204/32,no-resolve
