@@ -128,23 +128,15 @@ payload:
   - DOMAIN-SUFFIX,emby.kingemby.com
   # vody
   - DOMAIN-SUFFIX,vody.trevely.de5.net
-  # 茶包影院
-  - DOMAIN-SUFFIX,tbagemby.tbag.dpdns.org
-  - DOMAIN-SUFFIX,tbagemby.tbag.qzz.io
-  - DOMAIN-SUFFIX,tbagemby-kr.tbag.dpdns.org
   # msky影库
   - DOMAIN-SUFFIX,gcf.betop.uk
-  #盒马生鲜
-  - DOMAIN-SUFFIX,media.freshippo.uno
-  - DOMAIN-SUFFIX,embycc.wybcs.work
-  #9527
-  - DOMAIN-SUFFIX,emby.9ll.kdns.fr
-  - DOMAIN-SUFFIX,fmao.eu.org
   # cc
   - DOMAIN-SUFFIX,ccemby.eu.org
   # 观澜
   - DOMAIN-SUFFIX,emby.guanlan.org
   - DOMAIN-SUFFIX,og.998899.dpdns.org
+  # nox
+  - DOMAIN-SUFFIX,watch.vegatela.com
   
   - IP-CIDR,193.123.73.89/32,no-resolve
   - IP-CIDR,162.159.20.184/32,no-resolve
