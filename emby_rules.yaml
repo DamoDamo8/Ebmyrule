@@ -71,10 +71,8 @@ payload:
   - DOMAIN-SUFFIX,em.mlhyy.top
   - DOMAIN-SUFFIX,cn.mlhyy.top
   # 予初
-  - DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
-  - DOMAIN-SUFFIX,emby.yusen.us.ci
-  - DOMAIN-SUFFIX,embya.yusen.cyou
-  - DOMAIN-SUFFIX,emby.yusen.cc.cd
+  - DOMAIN-SUFFIX,yuchu.tv
+  
   # 茶百道 
   - DOMAIN-SUFFIX,live.chapanda.sbs
   - DOMAIN-SUFFIX,live.chapanda.site
