@@ -74,7 +74,7 @@ payload:
   - DOMAIN-SUFFIX,yuchu.tv
   
   # 茶百道 
-  - DOMAIN-SUFFIX,live.chapanda.sbs
+  - DOMAIN-SUFFIX,chapanda.site
   - DOMAIN-SUFFIX,live.chapanda.site
   # 沪上阿姨
   - DOMAIN-SUFFIX,emby.snowstorm.cc.cd
