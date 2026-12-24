@@ -26,7 +26,7 @@ jobs:
       # Checkout
       # ==================================================
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
@@ -42,38 +42,38 @@ jobs:
       # 下载最新稳定版 Mihomo
       # ==================================================
       - name: Download latest Mihomo
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
 
           API="https://api.github.com/repos/MetaCubeX/mihomo/releases/latest"
 
-          RELEASE=$(curl -fsSL \
+          RELEASE=$(curl --retry 5 --retry-all-errors --retry-delay 3 -fsSL \
             -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
             "$API")
 
-          TAG=$(echo "$RELEASE" | jq -r '.tag_name')
+          TAG=$(echo "$RELEASE" | jq -er '.tag_name')
 
           echo "Latest Mihomo: $TAG"
 
           ASSET="mihomo-linux-amd64-v1-${TAG}.gz"
 
-          URL=$(echo "$RELEASE" | jq -r \
+          ASSET_ID=$(echo "$RELEASE" | jq -er \
             --arg asset "$ASSET" \
             '.assets[]
              | select(.name == $asset)
-             | .browser_download_url')
+             | .id')
 
-          if [ -z "$URL" ] || [ "$URL" = "null" ]; then
-            echo "ERROR: Cannot find Mihomo asset:"
-            echo "$ASSET"
-            exit 1
-          fi
+          echo "Downloading asset: $ASSET"
 
-          echo "Downloading:"
-          echo "$URL"
-
-          curl -fL "$URL" -o mihomo.gz
+          curl --retry 5 --retry-all-errors --retry-delay 3 -fL \
+            -H "Accept: application/octet-stream" \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            "https://api.github.com/repos/MetaCubeX/mihomo/releases/assets/${ASSET_ID}" \
+            -o mihomo.gz
 
           gzip -d mihomo.gz
           chmod +x mihomo
@@ -480,8 +480,13 @@ jobs:
             emby_rules.list \
             emby_domain.list \
             emby_ip.list \
-            emby_domain.mrs \
-            emby_ip.mrs
+            emby_domain.mrs
+
+          if [ -f emby_ip.mrs ]; then
+            ls -lh emby_ip.mrs
+          else
+            echo "emby_ip.mrs: not generated (no IP rules)"
+          fi
 
           echo
           echo "================================="
@@ -520,7 +525,7 @@ jobs:
             user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add \
+          git add -A -- \
             emby_rules.list \
             emby_domain.list \
             emby_ip.list \
