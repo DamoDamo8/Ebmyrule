@@ -93,8 +93,9 @@ payload:
   - DOMAIN-SUFFIX,emby-sjc.misaka.si
   # 步兵
   - DOMAIN-SUFFIX,emby.111449.xyz
-
-
+  #略略略
+  - DOMAIN-SUFFIX,emby1.5671234.xyz
+  - DOMAIN-SUFFIX,emby2.5671234.xyz
   # 佬友记
   - DOMAIN-SUFFIX,emby.605305.xyz
   - DOMAIN-SUFFIX,ofo.033388.xyz
