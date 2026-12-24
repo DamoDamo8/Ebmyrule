@@ -86,16 +86,14 @@ payload:
   - DOMAIN-SUFFIX,nc1.misaka.si
   - DOMAIN-SUFFIX,ca1.misaka.si
   - DOMAIN-SUFFIX,de1.misaka.si
-  - DOMAIN-SUFFIX,ct.speedtest.sarl
-  - DOMAIN-SUFFIX,cu.speedtest.sarl
-  - DOMAIN-SUFFIX,cm.speedtest.sarl
   - DOMAIN-SUFFIX,emby-vip.misaka.si
   - DOMAIN-SUFFIX,emby-sjc.misaka.si
   # 步兵
   - DOMAIN-SUFFIX,emby.111449.xyz
-  #略略略
+  # 略略略
   - DOMAIN-SUFFIX,emby1.5671234.xyz
   - DOMAIN-SUFFIX,emby2.5671234.xyz
+
   # 佬友记
   - DOMAIN-SUFFIX,emby.605305.xyz
   - DOMAIN-SUFFIX,ofo.033388.xyz
@@ -109,7 +107,7 @@ payload:
   - DOMAIN-SUFFIX,yx.emby-cu.ccwu.cc
   # 百花剧院
   - DOMAIN-SUFFIX,ibukifuko.tech
-   # 大厨
+  # 大厨
   - DOMAIN-SUFFIX,e.zhuhule.com
   # 叶子
   - DOMAIN-SUFFIX,lyezi.cc
